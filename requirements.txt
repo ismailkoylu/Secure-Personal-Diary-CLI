@@ -1,0 +1,14 @@
+# Personal Diary Application Requirements
+# Python 3.7+ required
+
+# Core Python libraries (built-in)
+# os
+# sys
+# json
+# hashlib
+# uuid
+# datetime
+# typing
+# collections
+
+# No external dependencies required - uses only Python standard library
